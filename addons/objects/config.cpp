@@ -61,13 +61,7 @@ class CfgEditorSubcategories
 
 class CfgVehicles
 {
-	class Land_Ammobox_rounds_F;
-	class Pie_Fortify_AmmoBoxObject : Land_Ammobox_rounds_F
-	{
-		displayName="50cal Magazine(CSW)";
-		editorCategory = "Pie292ndAdds_EdCat_292nd";
-		editorSubcategory = "Pie292ndAdds_EdSubCat_Flags";
-	};
+	
 	/*class Land_Billboard_F;
 	class Pie_Billboard_SmokeRoles : Land_Billboard_F
 	{
@@ -131,6 +125,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndFlag_Kestrel: Pie292ndAdds_292ndFlag 
 	{
 		displayName="Flag(Kestrel)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Kestrel.paa'";
@@ -139,6 +135,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndFlag_Razor: Pie292ndAdds_292ndFlag 
 	{
 		displayName="Flag(Razor)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Razor.paa'";
@@ -147,6 +145,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndFlag_Paladin: Pie292ndAdds_292ndFlag 
 	{
 		displayName="Flag(Paladin)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Paladin.paa'";
@@ -155,6 +155,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndFlag_Bandit: Pie292ndAdds_292ndFlag 
 	{
 		displayName="Flag(Bandit)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Bandit.paa'";
@@ -163,6 +165,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndFlag_Quickdraw: Pie292ndAdds_292ndFlag 
 	{
 		displayName="Flag(Quickdraw)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Quickdraw.paa'";
@@ -173,6 +177,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndFlag_Lion: Pie292ndAdds_292ndFlag 
 	{
 		displayName="Flag(Lion)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Lion.paa'";
@@ -183,6 +189,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndFlag_Delta: Pie292ndAdds_292ndFlag 
 	{
 		displayName="Flag(Delta)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Delta.paa'";
@@ -191,6 +199,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndFlag_Viper: Pie292ndAdds_292ndFlag 
 	{
 		displayName="Flag(Viper)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Viper.paa'";
@@ -199,6 +209,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndFlag_Lancer: Pie292ndAdds_292ndFlag 
 	{
 		displayName="Flag(Lancer)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Lancer.paa'";
@@ -207,6 +219,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndFlag_Hussar: Pie292ndAdds_292ndFlag 
 	{
 		displayName="Flag(Hussar)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Hussar.paa'";
@@ -215,6 +229,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndFlag_Dragoon: Pie292ndAdds_292ndFlag 
 	{
 		displayName="Flag(Dragoon)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Dragoon.paa'";
@@ -225,6 +241,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndFlag_Echo: Pie292ndAdds_292ndFlag 
 	{
 		displayName="Flag(Echo)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Echo.paa'";
@@ -233,6 +251,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndFlag_Python: Pie292ndAdds_292ndFlag 
 	{
 		displayName="Flag(Python)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Python.paa'";
@@ -241,6 +261,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndFlag_Phalanx: Pie292ndAdds_292ndFlag 
 	{
 		displayName="Flag(Phalanx)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Phalanx.paa'";
@@ -249,6 +271,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndFlag_Knight: Pie292ndAdds_292ndFlag 
 	{
 		displayName="Flag(Knight)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Knight.paa'";
@@ -257,6 +281,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndFlag_Legion: Pie292ndAdds_292ndFlag 
 	{
 		displayName="Flag(Legion)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Legion.paa'";
@@ -267,6 +293,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndFlag_Foxtrot: Pie292ndAdds_292ndFlag 
 	{
 		displayName="Flag(Foxtrot)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Foxtrot.paa'";
@@ -275,6 +303,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndFlag_Cobra: Pie292ndAdds_292ndFlag 
 	{
 		displayName="Flag(Cobra)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Cobra.paa'";
@@ -283,6 +313,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndFlag_Longbow: Pie292ndAdds_292ndFlag 
 	{
 		displayName="Flag(Longbow)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Longbow.paa'";
@@ -291,6 +323,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndFlag_Saracen: Pie292ndAdds_292ndFlag 
 	{
 		displayName="Flag(Saracen)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Saracen.paa'";
@@ -299,6 +333,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndFlag_Crusader: Pie292ndAdds_292ndFlag 
 	{
 		displayName="Flag(Crusader)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Crusader.paa'";
@@ -307,6 +343,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndFlag_Overflow: Pie292ndAdds_292ndFlag 
 	{
 		displayName="Flag(Overflow)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Overflow.paa'";
@@ -335,6 +373,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndBanner_Kestrel : Pie292ndAdds_292ndBanner
 	{
         displayName="Banner(Kestrel)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Kestrel.paa']";
@@ -343,6 +383,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndBanner_Razor : Pie292ndAdds_292ndBanner
 	{
         displayName="Banner(Razor)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Razor.paa']";
@@ -351,6 +393,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndBanner_Paladin : Pie292ndAdds_292ndBanner
 	{
         displayName="Banner(Paladin)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Paladin.paa']";
@@ -359,6 +403,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndBanner_Bandit : Pie292ndAdds_292ndBanner
 	{
         displayName="Banner(Bandit)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Bandit.paa']";
@@ -367,6 +413,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndBanner_Quickdraw : Pie292ndAdds_292ndBanner
 	{
         displayName="Banner(Quickdraw)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Quickdraw.paa']";
@@ -377,6 +425,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndBanner_Lion : Pie292ndAdds_292ndBanner
 	{
         displayName="Banner(Lion)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Lion.paa']";
@@ -388,6 +438,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndBanner_Delta : Pie292ndAdds_292ndBanner
 	{
         displayName="Banner(Delta)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Delta.paa']";
@@ -396,6 +448,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndBanner_Viper : Pie292ndAdds_292ndBanner
 	{
         displayName="Banner(Viper)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Viper.paa']";
@@ -404,6 +458,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndBanner_Lancer : Pie292ndAdds_292ndBanner
 	{
         displayName="Banner(Lancer)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Lancer.paa']";
@@ -412,6 +468,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndBanner_Hussar : Pie292ndAdds_292ndBanner
 	{
         displayName="Banner(Hussar)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Hussar.paa']";
@@ -420,6 +478,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndBanner_Dragoon : Pie292ndAdds_292ndBanner
 	{
         displayName="Banner(Dragoon)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Dragoon.paa']";
@@ -431,6 +491,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndBanner_Echo : Pie292ndAdds_292ndBanner
 	{
         displayName="Banner(Echo)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Echo.paa']";
@@ -439,6 +501,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndBanner_Python : Pie292ndAdds_292ndBanner
 	{
         displayName="Banner(Python)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Python.paa']";
@@ -447,6 +511,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndBanner_Phalanx : Pie292ndAdds_292ndBanner
 	{
         displayName="Banner(Phalanx)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Phalanx.paa']";
@@ -455,6 +521,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndBanner_Knight : Pie292ndAdds_292ndBanner
 	{
         displayName="Banner(Knight)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Knight.paa']";
@@ -463,6 +531,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndBanner_Legion : Pie292ndAdds_292ndBanner
 	{
         displayName="Banner(Legion)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Legion.paa']";
@@ -473,6 +543,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndBanner_Foxtrot : Pie292ndAdds_292ndBanner
 	{
         displayName="Banner(Foxtrot)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Foxtrot.paa']";
@@ -481,6 +553,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndBanner_Cobra : Pie292ndAdds_292ndBanner
 	{
         displayName="Banner(Cobra)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Cobra.paa']";
@@ -489,6 +563,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndBanner_Longbow : Pie292ndAdds_292ndBanner
 	{
         displayName="Banner(Longbow)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Longbow.paa']";
@@ -497,6 +573,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndBanner_Saracen : Pie292ndAdds_292ndBanner
 	{
         displayName="Banner(Saracen)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Saracen.paa']";
@@ -505,6 +583,8 @@ class CfgVehicles
 	class Pie292ndAdds_292ndBanner_Crusader : Pie292ndAdds_292ndBanner
 	{
         displayName="Banner(Crusader)";
+		scope=2;
+        scopeCurator=2;
 		class EventHandlers
         {
             init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Crusader.paa']";
@@ -598,13 +678,25 @@ class CfgVehicles
 			init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\jaegerFlags\flag_AB_Totalists.paa'";
 		};
 	};
-
+	
+	class Land_Ammobox_rounds_F;
+	class Pie_Fortify_AmmoBoxObject : Land_Ammobox_rounds_F
+	{
+		displayName="50cal Magazine(CSW)";
+		editorCategory = "Pie292ndAdds_EdCat_292nd";
+		editorSubcategory = "Pie292ndAdds_EdSubCat_Supplies";
+		scope=2;
+        scopeCurator=2;
+	};
+	
 	class Box_IED_Exp_F;
 	class Pie292ndAdds_Fortfy_MineBox : Box_IED_Exp_F
 	{
 		displayName="Fortify Mine Box";
 		editorCategory = "Pie292ndAdds_EdCat_292nd";
 		editorSubcategory = "Pie292ndAdds_EdSubCat_Supplies";
+		scope=2;
+        scopeCurator=2;
 
 		class TransportBackpacks
 		{};
@@ -624,13 +716,17 @@ class CfgVehicles
 	};
 	//medical crates
 	//squad resupply
-	class ACE_medicalSupplyCrate;
-	class Pie292ndAdds_MedicalResupply_SquadResuply : ACE_medicalSupplyCrate {
+	//class ACE_medicalSupplyCrate; switched from ace crate to vanilla wooden crate
+	class Land_WoodenBox_F;
+	class Pie292ndAdds_MedicalResupply_SquadResuply : Land_WoodenBox_F {
 		displayname = "Squad Medical Resupply";
 		editorCategory = "Pie292ndAdds_EdCat_292nd";
 		editorSubcategory = "Pie292ndAdds_EdSubCat_MedicalSupplies";
+		simulation = "thingX";
 		mass = 200; 
 		slingLoadCargoMemoryPoints[] = {}; 
+		scope=2;
+        scopeCurator=2;
 		
 		class TransportMagazines {};
 		
@@ -715,11 +811,19 @@ class CfgVehicles
         };
 	};
 	//platoon resupply
-	class UK3CB_Cocaine_Pallet_Wrapped_Green;
-	class Pie292ndAdds_MedicalResupply_PlatoonResuply : UK3CB_Cocaine_Pallet_Wrapped_Green {
+	//class UK3CB_Cocaine_Pallet_Wrapped_Green; switched from 3cb pallet to vanilla container
+	class Land_CargoBox_V1_F;
+	class Pie292ndAdds_MedicalResupply_PlatoonResuply : Land_CargoBox_V1_F {
 		displayname = "Platoon Medical Resupply";
 		editorCategory = "Pie292ndAdds_EdCat_292nd";
 		editorSubcategory = "Pie292ndAdds_EdSubCat_MedicalSupplies";
+		simulation = "thingX";
+		scope=2;
+        scopeCurator=2;
+		
+		ace_cargo_hasCargo = 0;
+		ace_cargo_size = 8;
+		ace_cargo_canLoad = 1;
 		
 		class TransportMagazines {};
 		
@@ -848,6 +952,9 @@ class CfgVehicles
 		displayname = "Company Medical Resupply";
 		editorCategory = "Pie292ndAdds_EdCat_292nd";
 		editorSubcategory = "Pie292ndAdds_EdSubCat_MedicalSupplies";
+		simulation = "thingX";
+		scope=2;
+        scopeCurator=2;
 		
 		class TransportMagazines {};
 		
