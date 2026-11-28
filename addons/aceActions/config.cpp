@@ -16,7 +16,36 @@ class CfgPatches
 	};
 };
 
+class CfgFunctions 
+{
+	class Pie	{
+		class aceActions {
+			file = "292ndPieAdds\addons\aceActions\functions";
+			
+			class cutDownTrees {
+				//file = "292ndPieAdds\addons\fortify\functions\fn_CSWAmmoReplacer.sqf";
+			};
+		};
+	};
+};
+
+
 class CfgVehicles {
+	class Man;
+		class CAManBase: Man {
+			class ACE_SelfActions {
+				class ACE_Equipment {
+					class Pie292Adds_CutDownTrees {
+						displayName = "Cut down nearby vegetation";
+						condition = "[player, 'ACE_EntrenchingTool'] call BIS_fnc_hasItem";
+						exceptions[] = {};
+						statement = "[getPos player] call Pie_fnc_cutDownTrees";
+						//icon = "\z\dance.paa";
+					};
+				};
+			};
+		};
+
     class LandVehicle;
     class Car: LandVehicle {
         class ACE_Actions {
@@ -361,5 +390,3 @@ class Tank: LandVehicle {
     };
 
 };
-
-
