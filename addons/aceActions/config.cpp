@@ -37,16 +37,20 @@ class CfgVehicles {
 				class ACE_Equipment {
 					class Pie292Adds_CutDownTrees {
 						displayName = "Cut down nearby vegetation";
-						condition = "[player, 'ACE_EntrenchingTool'] call BIS_fnc_hasItem";
+						condition = "[_player, 'ACE_EntrenchingTool'] call BIS_fnc_hasItem";
 						exceptions[] = {};
-						statement = "[getPos player] call Pie_fnc_cutDownTrees";
-						//icon = "\z\dance.paa";
+						statement = "[_player] call Pie_fnc_cutDownTrees";
+						icon = "\a3\ui_f\data\igui\cfg\simpletasks\types\Use_ca.paa";
 					};
 				};
 			};
 		};
+	
 
-    class LandVehicle;
+	//["B_APC_Tracked_01_base_F","APC_Tracked_01_base_F","Tank_F","Tank","LandVehicle","Land","AllVehicles","All"]
+	//B_APC_Tracked_01_CRV_F
+    //class Car;
+	class LandVehicle;
     class Car: LandVehicle {
         class ACE_Actions {
 			class ACE_MainActions {
@@ -218,9 +222,59 @@ class CfgVehicles {
     };
 
 
+//lass B_APC_Tracked_01_CRV_F;
+class B_APC_Tracked_01_CRV_F {
+	class ACE_SelfActions {
+		class Pie292Adds_CutDownTrees_APC {
+			displayName = "Engineering";
+			condition = "true";
+			exceptions[] = {};
+			statement = "";
+			icon = "\a3\ui_f\data\igui\cfg\simpletasks\types\Use_ca.paa";
+
+			class Pie292Adds_Engineering_CutDownTrees_APC {
+				displayName = "Cut down nearby vegetation";
+				condition = "true";
+				exceptions[] = {};
+				statement = "[_player, true] call Pie_fnc_cutDownTrees";
+				icon = "\a3\ui_f\data\igui\cfg\simpletasks\types\Use_ca.paa";
+			};
+		};
+	};
+};
+
 
 
 class Tank: LandVehicle {
+	/*
+	class Tank_F {	
+		class APC_Tracked_01_base_F {
+			class B_APC_Tracked_01_base_F {
+				class B_APC_Tracked_01_CRV_F {
+					class ACE_SelfActions {
+						class Pie292Adds_CutDownTrees_APC {
+							displayName = "Cut down nearby vegetation";
+							condition = "true";
+							exceptions[] = {};
+							statement = "[_player, true] call Pie_fnc_cutDownTrees";
+							//icon = "\z\dance.paa";
+						};
+					};
+					class ACE_MainActions {
+						class Pie292Adds_CutDownTrees_APC_2 {
+							displayName = "Cut down nearby vegetation";
+							condition = "true";
+							exceptions[] = {};
+							statement = "[_player, true] call Pie_fnc_cutDownTrees";
+							//icon = "\z\dance.paa";
+						};
+					};
+				};
+			};
+		};
+	};
+*/
+
         class ACE_Actions {
 			class ACE_MainActions {
 				class Pie292Adds_AttachFlagToVehicle {
