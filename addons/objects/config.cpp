@@ -129,7 +129,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Kestrel.paa'";
+            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\specialties\flag_Kestrel.paa'";
         };
 	};
 	class Pie292ndAdds_292ndFlag_Razor: Pie292ndAdds_292ndFlag 
@@ -139,7 +139,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Razor.paa'";
+            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\specialties\flag_Razor.paa'";
         };
 	};
 	class Pie292ndAdds_292ndFlag_Paladin: Pie292ndAdds_292ndFlag 
@@ -149,7 +149,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Paladin.paa'";
+            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\specialties\flag_Paladin.paa'";
         };
 	};
 	class Pie292ndAdds_292ndFlag_Bandit: Pie292ndAdds_292ndFlag 
@@ -159,7 +159,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Bandit.paa'";
+            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\specialties\flag_Bandit.paa'";
         };
 	};
 	class Pie292ndAdds_292ndFlag_Quickdraw: Pie292ndAdds_292ndFlag 
@@ -169,7 +169,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Quickdraw.paa'";
+            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\lion\quickdraw\LION_QUICKDRAW_1.paa'";
         };
 	};
 	
@@ -181,7 +181,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Lion.paa'";
+            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\lion\LION_LEAD_L.paa'";
         };
 	};
 	
@@ -193,7 +193,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Delta.paa'";
+            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\delta\DELTA_LEAD_L.paa'";
         };
 	};
 	class Pie292ndAdds_292ndFlag_Viper: Pie292ndAdds_292ndFlag 
@@ -203,7 +203,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Viper.paa'";
+            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\delta\viper\flag_Viper.paa'";
         };
 	};
 	class Pie292ndAdds_292ndFlag_Lancer: Pie292ndAdds_292ndFlag 
@@ -213,7 +213,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Lancer.paa'";
+            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\delta\lancer\DELTA_LANCER_1.paa'";
         };
 	};
 	class Pie292ndAdds_292ndFlag_Hussar: Pie292ndAdds_292ndFlag 
@@ -223,7 +223,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Hussar.paa'";
+            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\delta\hussar\DELTA_HUSSAR_1.paa'";
         };
 	};
 	class Pie292ndAdds_292ndFlag_Dragoon: Pie292ndAdds_292ndFlag 
@@ -233,7 +233,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Dragoon.paa'";
+            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\delta\dragoon\DELTA_DRAGOON_1.paa'";
         };
 	};
 
@@ -245,7 +245,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Echo.paa'";
+            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\echo\ECHO_LEAD_L.paa'";
         };
 	};
 	class Pie292ndAdds_292ndFlag_Python: Pie292ndAdds_292ndFlag 
@@ -255,7 +255,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Python.paa'";
+            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\echo\python\flag_Python.paa'";
         };
 	};
 	class Pie292ndAdds_292ndFlag_Phalanx: Pie292ndAdds_292ndFlag 
@@ -265,7 +265,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Phalanx.paa'";
+            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\echo\phalanx\ECHO_PHALANX_1.paa'";
         };
 	};
 	class Pie292ndAdds_292ndFlag_Knight: Pie292ndAdds_292ndFlag 
@@ -275,7 +275,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Knight.paa'";
+            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\echo\knight\ECHO_KNIGHT_1.paa'";
         };
 	};
 	class Pie292ndAdds_292ndFlag_Legion: Pie292ndAdds_292ndFlag 
@@ -285,7 +285,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Legion.paa'";
+            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\echo\legion\ECHO_LEGION_1.paa'";
         };
 	};
 	
@@ -297,7 +297,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Foxtrot.paa'";
+            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\foxtrot\FOXTROT_LEAD_L.paa'";
         };
 	};
 	class Pie292ndAdds_292ndFlag_Cobra: Pie292ndAdds_292ndFlag 
@@ -307,7 +307,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Cobra.paa'";
+            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\foxtrot\cobra\flag_Cobra.paa'";
         };
 	};
 	class Pie292ndAdds_292ndFlag_Longbow: Pie292ndAdds_292ndFlag 
@@ -317,7 +317,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Longbow.paa'";
+            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\foxtrot\longbow\FOXTROT_LONGBOW_1.paa'";
         };
 	};
 	class Pie292ndAdds_292ndFlag_Saracen: Pie292ndAdds_292ndFlag 
@@ -327,7 +327,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Saracen.paa'";
+            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\foxtrot\saracen\FOXTROT_SARACEN_1.paa'";
         };
 	};
 	class Pie292ndAdds_292ndFlag_Crusader: Pie292ndAdds_292ndFlag 
@@ -337,7 +337,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Crusader.paa'";
+            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\foxtrot\crusader\FOXTROT_CRUSADER_1.paa'";
         };
 	};
 	class Pie292ndAdds_292ndFlag_Overflow: Pie292ndAdds_292ndFlag 
@@ -347,7 +347,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\flag_Overflow.paa'";
+            init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\lion\overflow\LION_OVERFLOW_1.paa'";
         };
 	};
 	
@@ -377,7 +377,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Kestrel.paa']";
+            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\specialties\flag_Kestrel.paa']";
         };	
 	};
 	class Pie292ndAdds_292ndBanner_Razor : Pie292ndAdds_292ndBanner
@@ -387,7 +387,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Razor.paa']";
+            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\specialties\flag_Razor.paa']";
         };	
 	};
 	class Pie292ndAdds_292ndBanner_Paladin : Pie292ndAdds_292ndBanner
@@ -397,7 +397,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Paladin.paa']";
+            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\specialties\flag_Paladin.paa']";
         };	
 	};
 	class Pie292ndAdds_292ndBanner_Bandit : Pie292ndAdds_292ndBanner
@@ -407,7 +407,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Bandit.paa']";
+            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\specialties\flag_Bandit.paa']";
         };	
 	};
 	class Pie292ndAdds_292ndBanner_Quickdraw : Pie292ndAdds_292ndBanner
@@ -417,7 +417,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Quickdraw.paa']";
+            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\lion\quickdraw\LION_QUICKDRAW_1.paa']";
         };	
 	};
 	
@@ -429,7 +429,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Lion.paa']";
+            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\lion\LION_LEAD_L.paa']";
         };	
 	};
 	
@@ -442,7 +442,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Delta.paa']";
+            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\delta\DELTA_LEAD_L.paa']";
         };	
 	};
 	class Pie292ndAdds_292ndBanner_Viper : Pie292ndAdds_292ndBanner
@@ -452,7 +452,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Viper.paa']";
+            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\delta\viper\DELTA_VIPER_1.paa']";
         };	
 	};
 	class Pie292ndAdds_292ndBanner_Lancer : Pie292ndAdds_292ndBanner
@@ -462,7 +462,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Lancer.paa']";
+            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\delta\lancer\DELTA_LANCER_1.paa']";
         };	
 	};
 	class Pie292ndAdds_292ndBanner_Hussar : Pie292ndAdds_292ndBanner
@@ -472,7 +472,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Hussar.paa']";
+            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\delta\hussar\DELTA_HUSSAR_1.paa']";
         };	
 	};
 	class Pie292ndAdds_292ndBanner_Dragoon : Pie292ndAdds_292ndBanner
@@ -482,7 +482,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Dragoon.paa']";
+            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\delta\dragoon\DELTA_DRAGOON_1.paa']";
         };	
 	};
 
@@ -495,7 +495,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Echo.paa']";
+            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\echo\ECHO_LEAD_L.paa']";
         };	
 	};
 	class Pie292ndAdds_292ndBanner_Python : Pie292ndAdds_292ndBanner
@@ -505,7 +505,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Python.paa']";
+            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\echo\python\ECHO_PYTHON_1.paa']";
         };	
 	};
 	class Pie292ndAdds_292ndBanner_Phalanx : Pie292ndAdds_292ndBanner
@@ -515,7 +515,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Phalanx.paa']";
+            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\echo\phalanx\ECHO_PHALANX_1.paa']";
         };	
 	};
 	class Pie292ndAdds_292ndBanner_Knight : Pie292ndAdds_292ndBanner
@@ -525,7 +525,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Knight.paa']";
+            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\echo\knight\ECHO_KNIGHT_1.paa']";
         };	
 	};
 	class Pie292ndAdds_292ndBanner_Legion : Pie292ndAdds_292ndBanner
@@ -535,7 +535,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Legion.paa']";
+            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\echo\legion\ECHO_LEGION_1.paa']";
         };	
 	};
 	
@@ -547,7 +547,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Foxtrot.paa']";
+            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\foxtrot\FOXTROT_LEAD_L.paa']";
         };	
 	};
 	class Pie292ndAdds_292ndBanner_Cobra : Pie292ndAdds_292ndBanner
@@ -557,7 +557,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Cobra.paa']";
+            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\foxtrot\cobra\FOXTROT_COBRA_1.paa']";
         };	
 	};
 	class Pie292ndAdds_292ndBanner_Longbow : Pie292ndAdds_292ndBanner
@@ -567,7 +567,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Longbow.paa']";
+            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\foxtrot\longbow\FOXTROT_LONGBOW_1.paa']";
         };	
 	};
 	class Pie292ndAdds_292ndBanner_Saracen : Pie292ndAdds_292ndBanner
@@ -577,7 +577,7 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Saracen.paa']";
+            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\foxtrot\saracen\FOXTROT_SARACEN_1.paa']";
         };	
 	};
 	class Pie292ndAdds_292ndBanner_Crusader : Pie292ndAdds_292ndBanner
@@ -587,13 +587,13 @@ class CfgVehicles
         scopeCurator=2;
 		class EventHandlers
         {
-            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\flag_Crusader.paa']";
+            init="(_this select 0) setObjectTextureGlobal [0,'292ndPieAdds\addons\data\flags\foxtrot\crusader\FOXTROT_CRUSADER_1.paa']";
         };	
 	};
 	
 	
 	
-	
+	/*
 	//jaeger flags
 	class Pie292ndAdds_JaegerFlag_CSR: Pie292ndAdds_292ndFlag 
 	{
@@ -678,6 +678,7 @@ class CfgVehicles
 			init="(_this select 0) setFlagTexture '292ndPieAdds\addons\data\flags\jaegerFlags\flag_AB_Totalists.paa'";
 		};
 	};
+    */
 	
 	class Land_Ammobox_rounds_F;
 	class Pie_Fortify_AmmoBoxObject : Land_Ammobox_rounds_F
